@@ -17,7 +17,9 @@
 - 🎓 Técnico em Informática e estudante de **Análise e Desenvolvimento de Sistemas**
 - ⚙️ Foco em **back-end**: regras de negócio, APIs e dados
 - 🤖 Uso **IA generativa** (Claude Code) para escrever, revisar e testar código, e integro IA nas minhas aplicações
-- 📍 Hortolândia, SP · Aberto a **estágio e júnior** (presencial, híbrido ou remoto)
+- 🧪 Gosto de código confiável: escrevo testes automatizados com **pytest**
+- 🎮 Nas horas livres, crio jogos no **Roblox Studio** com Luau
+- 📍 Hortolândia, SP
 
 ## 🛠️ Tecnologias
 
