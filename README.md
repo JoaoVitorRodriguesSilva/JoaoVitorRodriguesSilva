@@ -62,7 +62,7 @@ API REST de cadastro de pacientes e fila de atendimento com prioridade, com test
 </td>
 <td width="33%" valign="top">
 
-### 🇯🇵 Nihongo AI
+### 🎌 Nihongo AI
 
 Assistente de estudo de japonês que usa a API do Claude para explicar e corrigir frases.
 
@@ -90,7 +90,7 @@ Economia, upgrades, níveis, dano e save com DataStore para jogos de Roblox.
 ## 📚 Aprendendo agora
 
 - 🗄️ Bancos de dados com SQL
-- 🇯🇵 Japonês (日本語を勉強しています!)
+- 🎌 Japonês (日本語を勉強しています!)
 
 ---
 
