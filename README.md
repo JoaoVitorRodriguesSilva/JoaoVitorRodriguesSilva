@@ -6,11 +6,11 @@ Gosto de construir a parte de trás das aplicações: regras de negócio, APIs e
 
 ## 🛠️ Tecnologias
 
-**Linguagens:** Python, Luau
-**Back-end:** FastAPI, Pydantic, APIs REST
-**IA:** Claude Code, API da Anthropic, engenharia de prompt, MCP (Model Context Protocol)
-**Ferramentas:** Git, GitHub, pytest, Roblox Studio, Trello
-**Métodos:** Scrum, lógica de programação, modelagem de casos de uso
+- **Linguagens:** Python, Luau
+- **Back-end:** FastAPI, Pydantic, APIs REST
+- **IA:** Claude Code, API da Anthropic, engenharia de prompt, MCP (Model Context Protocol)
+- **Ferramentas:** Git, GitHub, pytest, Roblox Studio, Trello
+- **Métodos:** Scrum, lógica de programação, modelagem de casos de uso
 
 ## 🚀 Projetos em destaque
 
